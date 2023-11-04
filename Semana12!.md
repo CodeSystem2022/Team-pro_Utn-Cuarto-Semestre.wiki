@@ -1,0 +1,1 @@
+Exequiel no pudo ser scrum master ésta semana, lo sustituye Fernando Gregoratti.
